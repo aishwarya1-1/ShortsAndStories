@@ -2,7 +2,7 @@
 import { MailService } from '@sendgrid/mail';
 
 if (!process.env.SENDGRID_API_KEY) {
-  throw new Error("SENDGRID_API_KEY environment variable must be set");
+  console.log("SENDGRID_API_KEY environment variable must be set");
 }
 
 const mailService = new MailService();
